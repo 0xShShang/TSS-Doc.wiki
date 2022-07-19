@@ -9,11 +9,11 @@
 * Threshold-Signatures-whitepaper-nchain
 * Hierarchical Threshold Secret Sharing
 * (扩展阅读) Blazing Fast OT for Three-Round UC OT
+* (WhitePaper) https://github.com/ZenGo-X/gotham-city/blob/master/white-paper/white-paper.pdf
 
 2. Github repos
 * (Rust) https://github.com/cryptochill/tss-ecdsa-cli
 * (Rust) https://github.com/ZenGo-X/multi-party-ecdsa
 * (C++) https://github.com/unboundsecurity/blockchain-crypto-mpc
 * (Go) https://github.com/coinbase/kryptology
-
 
